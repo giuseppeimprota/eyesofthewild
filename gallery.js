@@ -11,7 +11,7 @@ function step(delta){
  history.replaceState(null,'',pictures[(at+delta+pictures.length)%pictures.length].href)
  show()
 }
-pictures.forEach(x=>x.onclick=e=>{if(e.metaKey||e.ctrlKey)return;e.preventDefault();history.pushState(null,'',x.href);show()})
+
 const [closeBtn,prev,next]=viewer.querySelectorAll('button')
 closeBtn.onclick=()=>viewer.close()
 viewer.onclose=()=>{if(!viewer.open&&at>=0)history.replaceState(null,'',location.pathname)}
