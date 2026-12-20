@@ -3,7 +3,7 @@
 @media(max-width:760px){header{padding:6px 6%}header img{width:80px;height:56px}header aside{display:none}header button{display:block;background:transparent;color:white;border:0;font:400 17px sourcesans3;padding:12px}nav{display:none;position:absolute;top:100%;left:0;width:100%;background:#11110ff7;padding:26px;flex-direction:column}nav.open{display:flex}main{padding:0 6% 44px;height:max(690px,100svh)}main img{object-position:59% center;height:73%}main:before{background:linear-gradient(0deg,#080705 25%,#080705 27%,#08070533 46%,transparent 69%,#0005)}h1{font-size:clamp(36px,10.6vw,58px)}.tag{font-size:13px}p{margin:18px 0 25px}footer{flex-direction:column;text-align:center}footer aside{justify-content:center}}
 
 body{display:flex;flex-direction:column;min-height:100svh;background:#000;font-weight:300}
-header{height:81px;background:#2b292480}nav{gap:19.5px;font-size:15.456px;font-weight:700}
+header{height:81px;background:#2b292480}nav{gap:19.5px;font-size:15.456px;font-weight:300}header nav a.current{font-weight:700}
 aside{padding-right:16px;gap:20px}svg{width:33px}
 main{height:calc(940px + 8.1vw);padding:0 4% 118px}
 main img{height:100%;object-position:42.864% 77.608%}main:before{background:rgba(0,0,0,.42)}
